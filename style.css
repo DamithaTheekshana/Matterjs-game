@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100px;
+  overflow: hidden;
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f8ff;
+}
+
+#game-area {
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px;
+  background: #ffffff;
+}
+
+canvas {
+  border: 5px solid;
+  max-width: 100%;
+}
+
